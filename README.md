@@ -23,3 +23,11 @@ Game Development, Indie Games, Game Physics, Active Ragdoll, Multiplayer Systems
 
 
 Always learning new technologies, experimenting with ideas, and building my own game projects
+
+      █████████
+      █▄█████▄█
+      █▼▼▼▼▼▼▼█
+      █       █
+      █▲▲▲▲▲▲▲█
+      █████████
+      ██     ██
